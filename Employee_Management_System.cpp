@@ -1,25 +1,6 @@
                     // ================================================
                     //             Employee Management System
                     // ================================================
-/*Q9 You are the HR manager of a company, and you are using employee management system to 
-manage the employee data. The system allows you to add new employees, display all employees, 
-search for an employee by ID, update employee salary, and delete an employee.  
-Create a struct employee with Attributes: 
-Name : String   
-ID : Integer 
-Department : String   
-Salary : Double  
-Functions: 
-addEmployee ( ) : Adds the employee to the directory  
-displayEmployees ( ) : Displays all the employees present in directory  
-searchEmployee ( ) : Search for the employee with Emp ID  
-updateEmployeeSalary  ( ) : Updates the salary of employee with Emp ID  
-deleteEmployee ( ) : Deletes the employee from the directory with Emp ID 
-Conditions: For every addition of new employee, print a message as "Employee added 
-successfully!" If there are no employees left in the directory, print "No employees to 
-display" If Employee not found print "Employee not found" */
-
-
 #include<iostream>
 #include<string>
 using namespace std;
